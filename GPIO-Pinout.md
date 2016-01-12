@@ -1,8 +1,8 @@
-**Raspberry A&BRev1,A+&B+Rev2, Pi2,PiZero**
+**Raspberry A&BRev1,A&BRev2, B+,Pi2,PiZero**
 
 ![raspberrypi gpios](http://raspi.tv/wp-content/uploads/2014/07/Raspberry-Pi-GPIO-pinouts.png)
 
-The RaspberryPi Zero has the same pinout of the A Rev2.
+The RaspberryPi 2 and Zero have the same pinout of the B+.
 
 **Beaglebone Black**
 
