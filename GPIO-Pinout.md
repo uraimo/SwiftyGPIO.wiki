@@ -1,6 +1,6 @@
 **Raspberry ARev1,ARev2,B+/2**
 
-![raspberrypi gpios](http://pimylifeup.com/wp-content/uploads/2015/09/Raspberry-Pi-GPIO-pinout-diagram.jpg)
+![raspberrypi gpios](http://raspi.tv/wp-content/uploads/2014/07/Raspberry-Pi-GPIO-pinouts.png)
 
 The RaspberryPi Zero has the same pinout of the A Rev2.
 
