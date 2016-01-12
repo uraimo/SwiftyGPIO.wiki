@@ -1,4 +1,4 @@
-**Raspberry ARev1,ARev2,B+/2**
+**Raspberry A&BRev1,A+&B+Rev2, Pi2,PiZero**
 
 ![raspberrypi gpios](http://raspi.tv/wp-content/uploads/2014/07/Raspberry-Pi-GPIO-pinouts.png)
 
