@@ -1,4 +1,4 @@
-Enablig SPI on Pi
+### Enablig SPI on a RaspberryPi
 
 The SPI peripheral is not turned on by default. To enable it, do the following.
 
@@ -20,4 +20,4 @@ The Pi should respond with
 
     /dev/spidev0.0  /dev/spidev0.1
 
-(See [Learn SparkFun](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial) for the full tutorial)
+(Original source: [Learn SparkFun](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial), check out their full guide)
