@@ -8,7 +8,7 @@ The RaspberryPi 2 and Zero have the same pinout of the B+.
 
 ![beaglebone gpios](http://pix.cs.olemiss.edu/csci581/BBBlackGPIOMap.png)
 
-**BananaPi/Pro**
+**BananaPi/Pro (Same pinout of the 40pins Raspberries)**
 
 ![bananapi gpios](https://bananapi.gitbooks.io/bpi-m2/content/GPIO%20define.png)
 
