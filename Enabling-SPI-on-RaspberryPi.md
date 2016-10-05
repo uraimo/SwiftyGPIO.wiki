@@ -21,3 +21,12 @@ The Pi should respond with
     /dev/spidev0.0  /dev/spidev0.1
 
 (Original source: [Learn SparkFun](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial), check out their full guide)
+
+
+Alternatively, if you are using Ubuntu or other OSes and raspi-config is not available, just edit `/boot/firmware/config.txt` adding this line:
+
+    dtparam=spi=on
+
+and reboot. 
+
+If it worked, you'll have two new spidev devices in /dev.
