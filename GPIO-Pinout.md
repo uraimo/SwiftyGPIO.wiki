@@ -2,7 +2,7 @@
 
 ![raspberrypi gpios](http://raspi.tv/wp-content/uploads/2014/07/Raspberry-Pi-GPIO-pinouts.png)
 
-The RaspberryPi 2 and Zero have the same pinout of the B+.
+The RaspberryPi 2 and Zero have the same pinout of the B+. The hardware SPI has MOSI0 in GPIO10 and SCLK0 in GPIO11.
 
 **Beaglebone Black**
 
