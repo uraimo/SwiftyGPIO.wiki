@@ -8,9 +8,11 @@ The RaspberryPi 2 and Zero have the same pinout of the B+. The hardware SPI has 
 
 ![beaglebone gpios](http://pix.cs.olemiss.edu/csci581/BBBlackGPIOMap.png)
 
-**BananaPi/Pro (Same pinout of the 40pins Raspberries)**
+**BananaPis (Same pinout of the 40pins Raspberries)**
 
-![bananapi gpios](https://bananapi.gitbooks.io/bpi-m2/content/GPIO%20define.png)
+M1 (A20 CPU)
+
+![bananapi gpios](https://bananapi.gitbooks.io/bpi-m1/content/en/Banana-Pi-GIPO.png)
 
 **Orange Pi**
 ![orange pi gpios](https://i.iinfo.cz/images/399/orange-pi-plus-5.png)
