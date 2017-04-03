@@ -16,11 +16,3 @@ The RaspberryPi 2 and Zero have the same pinout of the B+. The hardware SPI has 
 ## C.H.I.P.
 
 ![C.H.I.P. gpios](https://raw.githubusercontent.com/NextThingCo/CHIP-Hardware/master/CHIP%5Bv1_0%5D/CHIP_v1_0_PINOUT.png)
-
-## UDOO
-
-![UDOO classic pinout](http://www.open-electronics.org/wp-content/uploads/2014/04/udoo_Pinout.png)
-
-![udoo neo pinout1](http://udoo.org/docs-neo/img/gionji/DOCS_internal_pinout.PNG)
-
-![udoo neo pinout 2](http://udoo.org/docs-neo/img/gionji/DOCS_external_pinout.PNG)
