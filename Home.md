@@ -8,4 +8,4 @@ Welcome to the SwiftyGPIO wiki!
 
 [[Enabling the optional SPI driver on RaspberryPi|Enabling-SPI-on-RaspberryPi]]
 
-[[Configuring the UART on RaspberryPi and other boards|UART-Setup]]
+[[Enabling the optional UART on RaspberryPi and other boards|UART-Setup]]
