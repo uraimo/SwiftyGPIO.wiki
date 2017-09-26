@@ -2,6 +2,8 @@
 
 Before you can you the UART interface on a RaspberryPi you just need to disable the Linux login via UART with `raspi-config`. Just go to `Interfacing Options > Serial` and when asked click on `No` for Linux login and `Yes` for enable serial. A reboot may be necessary.
 
+**For the Raspberry Pi 3** read [this guide](https://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/).
+
 ### C.H.I.P.
 
 From the [documentation](https://docs.getchip.com/chip.html#serial-connection-to-a-microcontroller-or-other-peripheral):
