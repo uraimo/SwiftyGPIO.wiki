@@ -8,7 +8,7 @@ The RaspberryPi 2 and Zero have the same pinout of the B+. The hardware SPI has 
 
 ## Beaglebone Black
 
-![beaglebone gpios](http://pix.cs.olemiss.edu/csci581/BBBlackGPIOMap.png)
+![beaglebone gpios](https://insigntech.files.wordpress.com/2013/09/bbb_pinouts.jpg)
 
 ## Orange Pi
 ![orange pi gpios](https://i.iinfo.cz/images/399/orange-pi-plus-5.png)
