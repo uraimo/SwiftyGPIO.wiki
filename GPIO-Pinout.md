@@ -4,7 +4,7 @@
 
 The RaspberryPi 2 and Zero have the same pinout of the B+. The hardware SPI has MOSI0 in GPIO10 and SCLK0 in GPIO11. Here is a description with all the alternative functions (valid for all 40 pins RaspberryPis):
 
-![RPI pins](https://www.element14.com/community/servlet/JiveServlet/previewBody/73950-102-10-339300/pi3_gpio.png)
+![RPI pins](https://camo.githubusercontent.com/3af697a8467ed5288e78a473e873625fa2b9811c/68747470733a2f2f6d6172636f6d696e657276612e626c6f622e636f72652e77696e646f77732e6e65742f70686f746f732f5261737062657272795069325f50696e6f75742e706e67)
 
 ## Beaglebone Black
 
