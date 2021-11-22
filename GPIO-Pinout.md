@@ -20,6 +20,3 @@ This diagram refers to the pinout for the default mode-0 of the pins, as describ
 
 ![tinkerboard gpios](http://linuxgizmos.com/files/asus_tinkerboards_pinout.jpg)
 
-## C.H.I.P.
-
-![C.H.I.P. gpios](https://raw.githubusercontent.com/NextThingCo/CHIP-Hardware/master/CHIP%5Bv1_0%5D/CHIP_v1_0_PINOUT.png)
